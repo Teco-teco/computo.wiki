@@ -1,0 +1,1 @@
+Merge é um comando do Github que permite que possamos unir, mesclar _**branches**_ ao diretório principal de um projeto.
